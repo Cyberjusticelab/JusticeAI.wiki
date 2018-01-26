@@ -17,7 +17,7 @@ This page presents users and devs alike with an amalgam of quick fixes for the v
 **Docker remove all volumes:**    
 `sudo docker volume prune`    
 
-## PostgreSQL fix attempt:
+## Resetting PostgreSQL:
 1.  Get into postgres container:     
 `docker exec -it <CONTAINER_ID> bash`
 2.  Enter postgres command line:     
